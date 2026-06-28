@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de Senhas Roxo</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="conteudo">
+
+        <header class="conteudo-titulo">
+            <img src="unlock.svg" alt="Ícone de cadeado" class="icone-cadeado">
+
+            <h1 class="titulo-principal">
+                Gerador de Senhas
+            </h1>
+
+            <h2 class="titulo-secundario">
+                Gere instantaneamente uma senha aleatória e segura
+            </h2>
+        </header>
+
+        <section class="conteudo-senha">
+            <label for="campo-senha" class="senha-label">
+                Senha gerada
+            </label>
+
+            <div class="senha-container">
+                <input
+                    name="senha"
+                    type="text"
+                    id="campo-senha"
+                    readonly
+                    placeholder="Clique em gerar senha">
+                
+                <button id="copiar-senha" class="botao-copiar">
+                    📋 Copiar
+                </button>
+            </div>
+        </section>
+
+        <section class="parametro">
+
+            <h3 class="parametro-titulo">
+                Personalize sua senha
+            </h3>
+
+            <div class="parametro-coluna__senha">
+
+                <!-- Quantidade de caracteres -->
+                <div class="parametro-senha">
+
+                    <h4 class="parametro-senha__titulo">
+                        Número de caracteres
+                    </h4>
+
+                    <div class="parametro-senha-botoes">
+                        <button class="parametro-senha__botao" id="diminuir">
+                            −
+                        </button>
+
+                        <p class="parametro-senha__texto" id="quantidade-caracteres">
+                            12
+                        </p>
+
+                        <button class="parametro-senha__botao" id="aumentar">
+                            +
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Opções -->
+                <div class="parametro-senha">
+
+                    <h4 class="parametro-senha__titulo">
+                        Características da senha
+                    </h4>
+
+                    <div class="opcoes-senha">
+
+                        <label>
+                            <input type="checkbox" checked id="maiusculas">
+                            Letras maiúsculas
+                        </label>
+
+                        <label>
+                            <input type="checkbox" checked id="minusculas">
+                            Letras minúsculas
+                        </label>
+
+                        <label>
+                            <input type="checkbox" checked id="numeros">
+                            Números
+                        </label>
+
+                        <label>
+                            <input type="checkbox" checked id="simbolos">
+                            Símbolos especiais
+                        </label>
+
+                    </div>
+                </div>
+
+                <!-- Força -->
+                <div class="parametro-senha">
+
+                    <h4 class="parametro-senha__titulo">
+                        Força da senha
+                    </h4>
+
+                    <div class="forca-senha">
+                        <div class="barra-forca"></div>
+                    </div>
+
+                    <p class="texto-forca">
+                        Forte
+                    </p>
+
+                </div>
+
+            </div>
+
+            <button class="botao-gerar">
+                Gerar Nova Senha
+            </button>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
